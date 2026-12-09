@@ -1,12 +1,12 @@
-<p align="center"><img src="assets/icon.png" width="128" alt="Matrix"></p>
-<h1 align="center">Matrix</h1>
+<p align="center"><img src="assets/icon.png" width="128" alt="Geode"></p>
+<h1 align="center">Geode</h1>
 <p align="center">
   Офлайн-редактор таблиц с формулами, шифрованием и синхронизацией через GitHub.<br>
   Offline spreadsheet editor with formulas, encryption and GitHub sync.
 </p>
 <p align="center">
-  <a href="https://github.com/Finn013/Matrix/releases/latest">Скачать / Download</a> ·
-  <a href="https://finn013.github.io/Matrix/">Открыть онлайн / Open online</a>
+  <a href="https://github.com/Finn013/Geode/releases/latest">Скачать / Download</a> ·
+  <a href="https://finn013.github.io/Geode/">Открыть онлайн / Open online</a>
 </p>
 
 ---
@@ -28,9 +28,9 @@
 ### Скачать
 | Платформа | Файл |
 |---|---|
-| Любое устройство с браузером | `Matrix.html` |
-| Android 7+ | `Matrix.apk` |
-| iPhone, iPad, Mac | [finn013.github.io/Matrix](https://finn013.github.io/Matrix/) |
+| Любое устройство с браузером | `Geode.html` |
+| Android 7+ | `Geode.apk` |
+| iPhone, iPad, Mac | [finn013.github.io/Geode](https://finn013.github.io/Geode/) |
 
 ---
 
@@ -51,6 +51,6 @@ A single HTML file, no server. Data is stored encrypted on the device and can sy
 ### Download
 | Platform | File |
 |---|---|
-| Any device with a browser | `Matrix.html` |
-| Android 7+ | `Matrix.apk` |
-| iPhone, iPad, Mac | [finn013.github.io/Matrix](https://finn013.github.io/Matrix/) |
+| Any device with a browser | `Geode.html` |
+| Android 7+ | `Geode.apk` |
+| iPhone, iPad, Mac | [finn013.github.io/Geode](https://finn013.github.io/Geode/) |
